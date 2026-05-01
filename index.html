@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Registro de la persona Usuaria</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <div id="main-container">
+
+    <header class="page-header">
+      <span class="badge">UVEG · Reto 3</span>
+      <h1>Registro de la <span>persona Usuaria</span></h1>
+      <p>Completa los campos a continuación para crear tu cuenta.</p>
+    </header>
+
+    <div id="form-card">
+      <form action="#" method="post" novalidate>
+
+        <!-- SECCIÓN: DATOS PERSONALES -->
+        <section class="form-section">
+          <p class="section-title">Datos personales</p>
+          <div class="field-group">
+            <div>
+              <label for="nombre">Nombre</label>
+              <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required />
+            </div>
+            <div>
+              <label for="apellido">Apellido</label>
+              <input type="text" id="apellido" name="apellido" placeholder="Tu apellido" required />
+            </div>
+          </div>
+        </section>
+
+        <!-- SECCIÓN: CUENTA -->
+        <section class="form-section">
+          <p class="section-title">Cuenta</p>
+          <div class="field-single" style="margin-bottom:16px;">
+            <label for="correo">Correo Electrónico</label>
+            <input type="email" id="correo" name="correo" placeholder="correo@ejemplo.com" required />
+          </div>
+          <div class="field-single">
+            <label for="contrasena">Contraseña</label>
+            <input type="password" id="contrasena" name="contrasena" placeholder="Mínimo 8 caracteres" required />
+          </div>
+        </section>
+
+        <!-- SECCIÓN: DESCRIPCIÓN -->
+        <section class="form-section">
+          <p class="section-title">Sobre ti</p>
+          <label for="descripcion">Breve descripción</label>
+          <textarea
+            id="descripcion"
+            name="descripcion"
+            placeholder="Cuéntanos un poco sobre ti..."
+          ></textarea>
+        </section>
+
+        <!-- SECCIÓN: INTERESES -->
+        <section class="form-section" id="interests-section">
+          <p class="section-title">Mis intereses</p>
+          <div class="checkbox-grid">
+            <div class="checkbox-item">
+              <input type="checkbox" id="tecnologia" name="intereses" value="tecnologia" />
+              <label for="tecnologia">Tecnología</label>
+            </div>
+            <div class="checkbox-item">
+              <input type="checkbox" id="arte" name="intereses" value="arte" />
+              <label for="arte">Arte</label>
+            </div>
+            <div class="checkbox-item">
+              <input type="checkbox" id="deporte" name="intereses" value="deporte" />
+              <label for="deporte">Deporte</label>
+            </div>
+            <div class="checkbox-item">
+              <input type="checkbox" id="musica" name="intereses" value="musica" />
+              <label for="musica">Música</label>
+            </div>
+            <div class="checkbox-item">
+              <input type="checkbox" id="ciencia" name="intereses" value="ciencia" />
+              <label for="ciencia">Ciencia</label>
+            </div>
+            <div class="checkbox-item">
+              <input type="checkbox" id="viajes" name="intereses" value="viajes" />
+              <label for="viajes">Viajes</label>
+            </div>
+          </div>
+        </section>
+
+        <button type="submit" id="submit-btn">Registrarse</button>
+
+      </form>
+      <p class="form-footer">Al registrarte aceptas los términos y condiciones de uso.</p>
+    </div>
+
+  </div>
+
+</body>
+</html>
